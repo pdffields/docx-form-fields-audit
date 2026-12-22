@@ -1,0 +1,28 @@
+{
+  "name": "docx-form-fields-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit Word (.docx) files for legacy <w:ffData> fields, <w:sdt> content controls, underscore blanks, and checkbox glyphs before converting to fillable AcroForm PDF.",
+  "type": "module",
+  "bin": {
+    "docx-form-fields-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "docx",
+    "word",
+    "fillable-pdf",
+    "acroform",
+    "forms",
+    "ooxml",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields (https://www.pdffields.com)",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/word-to-fillable-pdf",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
